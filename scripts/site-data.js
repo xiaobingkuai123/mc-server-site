@@ -9,7 +9,7 @@ window.SITE_DATA = {
   serverState: "正在获取服务器状态...",
   onlineCount: "--",
   maxCount: "--",
-  serverVersion: "26.3-1.7.x",
+  serverVersion: "--",
   // 首页四个概览卡片，写玩家进服前最关心的信息
   overview: [
     {
@@ -47,8 +47,8 @@ window.SITE_DATA = {
     },
     {
       icon: "03",
-      title: "活动安排",
-      text: "Q群不定期发布各种活动"
+      title: "更多更新",
+      text: "不定期更新服务器玩法"
     },
     {
       icon: "04",
@@ -83,19 +83,19 @@ window.SITE_DATA = {
   // 公告写最近发生的具体事，不要写宣传口号
   news: [
     {
+      date: "2026-11-28",
+      title: "服务器版本更新",
+      text: "更新至26.3版本"
+    },
+    {
+      date: "2026-11-21",
+      title: "功能更新",
+      text: "增加公共AI，聊天栏@AI即可触发"
+    },
+    {
       date: "2026-11-07",
       title: "Bug修复",
       text: "修复了玩家激活被设为领地的末地门刷物品问题"
-    },
-    {
-      date: "2026-10-23",
-      title: "Bug修复",
-      text: "修复了玩家传送时消息发送问题"
-    },
-    {
-      date: "2026-10-09",
-      title: "新功能",
-      text: "现在玩家可以通过菜单创建家/领地"
     }
   ],
   joinSteps: [
